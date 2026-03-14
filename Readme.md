@@ -12,7 +12,6 @@ This project demonstrates the implementation of a deep learning model for simult
 
 The project uses the **MNIST** dataset of handwritten digits, which is directly loaded using `tensorflow_datasets`.
 
-- **Source**: [MNIST Digit Recognizer](https://www.kaggle.com/c/digit-recognizer) (Reference)
 - **Framework**: Developed using TensorFlow and TensorFlow Datasets (TFDS).
 
 ## Installation & Setup
