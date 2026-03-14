@@ -10,12 +10,24 @@ This project demonstrates the implementation of a deep learning model for simult
 
 ## Dataset
 
-The project uses the **MNIST** dataset of handwritten digits, augmented with synthetic bounding box coordinates for localization tasks.
+The project uses the **MNIST** dataset of handwritten digits, which is directly loaded using `tensorflow_datasets`.
 
-- **Kaggle Link**: [MNIST Digit Recognizer](https://www.kaggle.com/c/digit-recognizer) (Base dataset)
+- **Source**: [MNIST Digit Recognizer](https://www.kaggle.com/c/digit-recognizer) (Reference)
 - **Framework**: Developed using TensorFlow and TensorFlow Datasets (TFDS).
 
-## How to Run
+## Installation & Setup
 
-1. Ensure TensorFlow is installed: `pip install tensorflow tensorflow-datasets matplotlib numpy pillow`.
-2. Open `Object_Detector.ipynb` and run the cells to train and visualize the object detector.
+1. **Create a Virtual Environment**:
+   ```bash
+   python -m venv venv
+   source venv/Scripts/activate  # On Windows: venv\Scripts\activate
+   ```
+
+2. **Install Requirements**:
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+3. **Run the Project**:
+   - Open `Object_Detector.ipynb`.
+   - The MNIST dataset will be automatically downloaded via `tensorflow_datasets` when you run the notebook.
